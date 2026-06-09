@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="contentService" height="400" width="640" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.AlarmList" id="AlarmList1" top="20" left="20" height="340" zIndex="0" itemsPerPage="7">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.AlarmListItem" id="AlarmListItem1" zIndex="0" columnType="timestamp" text="Timestamp" />
+        <Widget xsi:type="widgets.brease.AlarmListItem" id="AlarmListItem2" width="380" zIndex="1" text="Message" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

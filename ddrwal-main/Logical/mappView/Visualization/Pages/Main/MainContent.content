@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="ContentMain" height="400" width="640" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ButtonBar" id="ModeBar" top="240" left="60" width="220" zIndex="0">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="AutoButton" top="0" left="0" zIndex="0" text="Auto" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ManualButton" top="0" left="120" zIndex="1" text="Manual" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.DropDownBox" id="ChooseLetter" top="280" left="120" width="120" height="40" zIndex="1" dataProvider="[{'value':'0','text':'Wybierz literę'},{'value':'1','text':'W'},{'value':'2','text':'R'},{'value':'3','text':'I'},{'value':'4','text':'U'},{'value':'5','text':'X'},{'value':'6','text':'i'}]" selectedValue="1" visible="false" />
+    <Widget xsi:type="widgets.brease.Button" id="StartButton" top="200" left="120" zIndex="2" text="Start" />
+    <Widget xsi:type="widgets.brease.RadioButton" id="SAxisButton" top="280" left="30" width="60" zIndex="3" text="S" />
+    <Widget xsi:type="widgets.brease.Button" id="JogButton" top="360" left="130" zIndex="4" text="Jog" />
+    <Widget xsi:type="widgets.brease.Label" id="Label3" top="280" left="120" width="120" zIndex="5" text="Input Position" />
+    <Widget xsi:type="widgets.brease.Label" id="Label4" top="280" left="240" width="120" zIndex="6" text="Input Velocity" />
+    <Widget xsi:type="widgets.brease.MomentaryPushButton" id="PlusJog" top="360" left="250" zIndex="7" text="+" />
+    <Widget xsi:type="widgets.brease.MomentaryPushButton" id="MinusJog" top="360" left="10" zIndex="8" text="-" />
+    <Widget xsi:type="widgets.brease.Button" id="DoHome" top="200" left="0" zIndex="9" text="Home" />
+    <Widget xsi:type="widgets.brease.ImageList" id="PowerButton" top="0" left="0" width="60" height="60" zIndex="10" imageList="['On.svg', 'Off.svg']" imagePrefix="Media/SymbolLib/Symbols/" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="ChooseAxis" top="320" left="10" zIndex="11" dataProvider="[{'value':'0','text':'X'},{'value':'1','text':'Y'},{'value':'2','text':'Z'},{'value':'3','text':'Wybierz oś'}]" selectedIndex="3" selectedValue="3" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="PosInput" top="320" left="130" zIndex="12" maxValue="300" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="VelInput" top="320" left="250" zIndex="13" maxValue="60" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ButtonStop" top="280" left="260" width="60" height="60" zIndex="14" text="STOP" fontSize="15px" visible="false" />
+    <Widget xsi:type="widgets.brease.ImageList" id="ImageList1" top="60" left="0" width="60" height="60" zIndex="15" imageList="['InProgress.svg', 'Home.svg']" imagePrefix="Media/SymbolLib/Symbols/" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox1" top="40" left="60" width="260" zIndex="16" dataProvider="[{'value':'0','text':'CNC DISABLED'},{'value':'1','text':'CNC POWER UP'},{'value':'2','text':'CNC ALARM'},{'value':'3','text':'CNC HOME'},{'value':'4','text':'CNC ACTIVE'}]" selectedValue="0" enable="false" />
+    <Widget xsi:type="widgets.brease.DropDownBox" id="DropDownBox2" top="80" left="60" width="260" zIndex="17" dataProvider="[{'value':'0','text':'INACTIVE'},{'value':'1','text':'AUTO CONFIGURATION'},{'value':'2','text':'MEASURE AUTO'},{'value':'3','text':'AUTO PREPARE'},{'value':'4','text':'START ENGRAVING'},{'value':'5','text':'ENGRAVING LETTER'},{'value':'6','text':'STOP AUTO'},{'value':'7','text':'STOP MEASURE'},{'value':'8','text':'OBJECT DISSAPEARED'},{'value':'9','text':'MANUAL CONFIGURATION'},{'value':'10','text':'MANUAL START'},{'value':'11','text':'PREPARE JOG'},{'value':'12','text':'MANUAL MOVING'},{'value':'13','text':'EMERGENCY'},{'value':'14','text':'JOGGING'}]" selectedValue="0" enable="false" />
+    <Widget xsi:type="widgets.brease.TextOutput" id="TextOutput1" top="0" left="60" width="420" zIndex="18" />
+    <Widget xsi:type="widgets.brease.Button" id="ButtonStopAuto" top="280" left="0" height="60" zIndex="19" text="StopAuto" visible="false" />
+    <Widget xsi:type="widgets.brease.OnlineChartHDA" id="OnlineChartHDA1" top="200" left="340" width="300" height="200" zIndex="20">
+      <Properties>
+        <yAxis>
+          <Element id="yAxis1" color="rgba(255, 128, 0, 1)" />
+        </yAxis>
+        <xAxis>
+          <Element id="xAxis1" color="rgba(192, 192, 192, 1)" timeFormat="ss" />
+        </xAxis>
+        <graph>
+          <Element id="graph1" yAxisReference="yAxis1" lineColor="rgba(255, 255, 128, 1)" />
+          <Element id="graph2" yAxisReference="yAxis1" lineColor="rgba(128, 255, 128, 1)" />
+          <Element id="graph3" yAxisReference="yAxis1" lineColor="rgba(128, 255, 255, 1)" />
+        </graph>
+        <cursor>
+          <Element id="cursor1" />
+        </cursor>
+      </Properties>
+    </Widget>
+    <Widget xsi:type="widgets.brease.OnlineChartHDA" id="OnlineChartHDA2" top="0" left="340" width="300" height="200" zIndex="21">
+      <Properties>
+        <yAxis>
+          <Element id="yAxis1" color="rgba(255, 128, 0, 1)" />
+        </yAxis>
+        <xAxis>
+          <Element id="xAxis1" color="rgba(192, 192, 192, 1)" timeFormat="ss" />
+        </xAxis>
+        <graph>
+          <Element id="graph1" yAxisReference="yAxis1" lineColor="rgba(255, 255, 128, 1)" />
+          <Element id="graph2" yAxisReference="yAxis1" lineColor="rgba(128, 255, 128, 1)" />
+          <Element id="graph3" yAxisReference="yAxis1" lineColor="rgba(128, 255, 255, 1)" />
+        </graph>
+        <cursor>
+          <Element id="cursor1" />
+        </cursor>
+      </Properties>
+    </Widget>
+    <Widget xsi:type="widgets.brease.Label" id="Label1" top="120" left="20" width="160" zIndex="22" text="Actual Position X Y Z" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput4" top="140" left="0" width="80" zIndex="23" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput7" top="140" left="80" width="80" zIndex="24" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput8" top="140" left="160" width="80" zIndex="25" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="160" left="20" width="80" height="20" zIndex="26" backColor="rgba(255, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle2" top="160" left="100" width="80" height="20" zIndex="27" backColor="rgba(128, 255, 128, 1)" />
+    <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle3" top="160" left="180" width="80" height="20" zIndex="28" backColor="rgba(128, 255, 255, 1)" />
+  </Widgets>
+</Content>

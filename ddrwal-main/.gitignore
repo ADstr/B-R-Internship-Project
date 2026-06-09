@@ -1,0 +1,30 @@
+#Ignore AR versions
+/AS/System
+
+#Ignore project binaries
+/Binaries
+
+#Ignore project diagnosis
+/Diagnosis
+
+#Ignore project temporary files
+/Temp
+
+#Ignore upgrades
+/Upgrades
+
+#Ignore .set and .isopen files
+/*.set
+/*.isopen
+
+#Ignore all debug.log files
+debug.log
+
+#Ignore temporary safety files
+/Physical/**/DLFiles
+
+#Keep compiled safety project (to be checked)
+!/Physical/**/DLFiles/assl1.bin
+
+#Ignore revinfo (Loupe)
+*RevInfo.var

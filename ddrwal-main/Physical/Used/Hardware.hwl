@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Used.Hardware.hw" LastWriteTime="09/15/2023 10:29:23" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="4PPC80_0702_11B" Type="4PPC80.0702-11B" X="100" Y="100" />
+    <Module Name="8V1010.00-2b" Type="8V1010.00-2" X="539" Y="244" />
+    <Module Name="8AC120.60-1" Type="8AC120.60-1" X="564.2" Y="359.5" />
+    <Module Name="8AC114.60-2b" Type="8AC114.60-2" X="541.8" Y="359.5" />
+    <Module Name="8V1010.00-2c" Type="8V1010.00-2" X="659" Y="244" />
+    <Module Name="8AC120.60-1c" Type="8AC120.60-1" X="673" Y="359.5" />
+    <Module Name="8AC114.60-2c" Type="8AC114.60-2" X="661.8" Y="359.5" />
+    <Module Name="80VD100PD.C000-01" Type="80VD100PD.C000-01" X="407" Y="267" />
+    <Module Name="X20BB80" Type="X20BB80" X="172.400009" Y="278.5" />
+    <Module Name="X20BM11" Type="X20BM11" X="210.400009" Y="278.5" />
+    <Module Name="X20DO9322" Type="X20DO9322" X="210.400009" Y="278.5" />
+    <Module Name="X20TB12a" Type="X20TB12" X="210.400009" Y="305.5" />
+    <Module Name="X20BM11a" Type="X20BM11" X="223.400009" Y="278.5" />
+    <Module Name="X20DI9371" Type="X20DI9371" X="223.400009" Y="278.5" />
+    <Module Name="X20TB12b" Type="X20TB12" X="223.400009" Y="305.5" />
+    <Module Name="X20BM33" Type="X20BM33" X="236.400009" Y="278.5" />
+    <Module Name="X20SLX410" Type="X20SLX410" X="236.400009" Y="278.5" />
+    <Module Name="X20TB52" Type="X20TB52" X="249.400009" Y="304.5" />
+    <Module Name="X20BM33a" Type="X20BM33" X="262.400024" Y="278.5" />
+    <Module Name="X20SO2110" Type="X20SO2110" X="262.400024" Y="278.5" />
+    <Module Name="X20TB52a" Type="X20TB52" X="275.400024" Y="304.5" />
+    <Module Name="X20BM11b" Type="X20BM11" X="288.400024" Y="278.5" />
+    <Module Name="X20BT9400" Type="X20BT9400" X="288.400024" Y="278.5" />
+    <Module Name="X20TB12c" Type="X20TB12" X="288.400024" Y="305.5" />
+    <Module Name="X20PS9400" Type="X20PS9400" X="197.400009" Y="278.5" />
+    <Module Name="X20TB12" Type="X20TB12" X="197.400009" Y="305.5" />
+    <Module Name="X20BC0083" Type="X20BC0083" X="172.400009" Y="278.5" />
+    <Module Name="4XP0000.00-K21" Type="4XP0000.00-K21" X="301.400024" Y="127.099976" />
+  </Modules>
+  <Links>
+    <Link From="4PPC80_0702_11B" To="X20BC0083" FromPort="IF1" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="131.15" Y="211.1" />
+      <Point X="131.15" Y="211.1" />
+      <Point X="131.15" Y="216.1" />
+      <Point X="131.15" Y="353.5" />
+      <Point X="171.400009" Y="353.5" />
+      <Point X="186.400009" Y="353.5" />
+      <Point X="186.400009" Y="353.5" />
+    </Link>
+    <Link From="X20BC0083" To="80VD100PD.C000-01" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="186.400009" Y="368.5" />
+      <Point X="186.400009" Y="368.5" />
+      <Point X="186.400009" Y="378.5" />
+      <Point X="186.400009" Y="415" />
+      <Point X="475" Y="415" />
+      <Point X="475" Y="326" />
+      <Point X="465" Y="326" />
+      <Point X="446" Y="326" />
+      <Point X="446" Y="341" />
+    </Link>
+    <Link From="8AC114.60-2b" To="8AC114.60-2c" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="547.899963" Y="397.1" />
+      <Point X="547.899963" Y="397.1" />
+      <Point X="538.899963" Y="397.1" />
+      <Point X="525" Y="397.1" />
+      <Point X="525" Y="435" />
+      <Point X="595" Y="435" />
+      <Point X="595" Y="387.3" />
+      <Point X="658.899963" Y="387.3" />
+      <Point X="667.899963" Y="387.3" />
+      <Point X="667.899963" Y="387.3" />
+    </Link>
+    <Link From="80VD100PD.C000-01" To="8AC114.60-2b" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="456" Y="341" />
+      <Point X="456" Y="341" />
+      <Point X="465" Y="341" />
+      <Point X="482" Y="341" />
+      <Point X="482" Y="387.3" />
+      <Point X="538.899963" Y="387.3" />
+      <Point X="547.899963" Y="387.3" />
+      <Point X="547.899963" Y="387.3" />
+    </Link>
+    <Link From="4XP0000.00-K21" To="X20BT9400" FromPort="X2X1" ToPort="X2X1" IsRoutedByUser="False">
+      <Point X="380.400024" Y="211.1" />
+      <Point X="380.400024" Y="211.1" />
+      <Point X="380.400024" Y="216.1" />
+      <Point X="380.400024" Y="322.5" />
+      <Point X="302.400024" Y="322.5" />
+      <Point X="295.400024" Y="322.5" />
+      <Point X="295.400024" Y="322.5" />
+    </Link>
+  </Links>
+  <InfoElements />
+</BR.AS.HardwareTopology>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="DataObject" Language="Cnc">X</Object>
+    <Object Type="DataObject" Language="Cnc">WW</Object>
+    <Object Type="DataObject" Language="Cnc">U</Object>
+    <Object Type="DataObject" Language="Cnc">R</Object>
+    <Object Type="DataObject" Language="Cnc">I</Object>
+    <Object Type="DataObject" Language="Cnc">IWithDot</Object>
+  </Objects>
+</Package>

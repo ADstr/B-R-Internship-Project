@@ -1,0 +1,8 @@
+
+%001 (CncProgram)
+
+N10 G90 G01 Y150 Z110 F=1200
+(N15 G91 G01 X := -xCentre)
+N20 M03
+
+N999 M30

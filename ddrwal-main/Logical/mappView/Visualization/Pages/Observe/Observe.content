@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="ObserveContent" height="400" width="640" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.Label" id="Label1" top="40" left="520" width="120" zIndex="0" text="Actual Position" />
+    <Widget xsi:type="widgets.brease.Label" id="Label2" top="240" left="520" width="120" zIndex="1" text="Actual Velocity" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput3" top="280" left="540" zIndex="2" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput5" top="320" left="540" zIndex="3" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput6" top="360" left="540" zIndex="4" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput4" top="80" left="540" zIndex="5" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput7" top="120" left="540" zIndex="6" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput8" top="160" left="540" zIndex="7" />
+    <Widget xsi:type="widgets.brease.OnlineChartHDA" id="OnlineChartHDA1" top="200" left="0" width="520" height="200" zIndex="8">
+      <Properties>
+        <yAxis>
+          <Element id="yAxis1" color="rgba(255, 128, 0, 1)" />
+        </yAxis>
+        <xAxis>
+          <Element id="xAxis1" color="rgba(192, 192, 192, 1)" />
+        </xAxis>
+        <graph>
+          <Element id="graph1" yAxisReference="yAxis1" lineColor="rgba(255, 255, 128, 1)" />
+          <Element id="graph2" yAxisReference="yAxis1" lineColor="rgba(128, 255, 128, 1)" />
+          <Element id="graph3" yAxisReference="yAxis1" lineColor="rgba(128, 255, 255, 1)" />
+        </graph>
+        <cursor>
+          <Element id="cursor1" />
+        </cursor>
+      </Properties>
+    </Widget>
+    <Widget xsi:type="widgets.brease.OnlineChartHDA" id="OnlineChartHDA2" top="0" left="0" width="520" height="200" zIndex="9">
+      <Properties>
+        <yAxis>
+          <Element id="yAxis1" color="rgba(255, 128, 0, 1)" />
+        </yAxis>
+        <xAxis>
+          <Element id="xAxis1" color="rgba(192, 192, 192, 1)" />
+        </xAxis>
+        <graph>
+          <Element id="graph1" yAxisReference="yAxis1" lineColor="rgba(255, 255, 128, 1)" />
+          <Element id="graph2" yAxisReference="yAxis1" lineColor="rgba(128, 255, 128, 1)" />
+          <Element id="graph3" yAxisReference="yAxis1" lineColor="rgba(128, 255, 255, 1)" />
+        </graph>
+        <cursor>
+          <Element id="cursor1" />
+        </cursor>
+      </Properties>
+    </Widget>
+  </Widgets>
+</Content>

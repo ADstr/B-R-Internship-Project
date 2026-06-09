@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="ContentNavigation" height="440" width="160" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationMain" top="60" left="20" zIndex="0" pageId="pageMain" text="Main" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationLogin" top="120" left="20" zIndex="1" pageId="pageLogin" text="Login" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationAlarm" top="180" left="20" zIndex="2" pageId="pageService" text="Alarm" />
+    <Widget xsi:type="widgets.brease.NavigationButton" id="NavigationObserve" top="240" left="20" zIndex="3" pageId="ObserveCommon" text="Observe" />
+  </Widgets>
+</Content>

@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<OpcUaSource FileVersion="9" ArVersion="G4.93">
+  <Aliases>
+    <ACLAliases />
+    <EURangeViolationAliases />
+    <EURangesAliases />
+    <EngineeringUnitAliases />
+  </Aliases>
+  <DefaultView>
+    <Module Name="&lt;Default&gt;">
+      <Task Name="Program">
+        <Variable Name="diPowerON" />
+        <Variable Name="diAxis" />
+        <Variable Name="diConfirmEmergency" />
+        <Variable Name="diEmergency" />
+        <Variable Name="diHome" />
+        <Variable Name="diIsManual" />
+        <Variable Name="diLetter" />
+        <Variable Name="diSAxisOn" />
+        <Variable Name="diSensor" />
+        <Variable Name="diStartMode" />
+        <Variable Name="diStop" />
+        <Variable Name="MpAxis_S">
+          <Variable Name="Position" />
+          <Variable Name="Velocity" />
+        </Variable>
+        <Variable Name="MpAxis_X">
+          <Variable Name="Position" />
+          <Variable Name="Velocity" />
+          <Variable Name="Info" RecursiveEnable="2" />
+        </Variable>
+        <Variable Name="MpAxis_Y">
+          <Variable Name="Position" />
+          <Variable Name="Velocity" />
+        </Variable>
+        <Variable Name="MpAxis_Z">
+          <Variable Name="Position" />
+          <Variable Name="Velocity" />
+        </Variable>
+        <Variable Name="diJog" />
+        <Variable Name="MpCncFlex_0">
+          <Variable Name="Home" />
+          <Variable Name="IsHomed" />
+        </Variable>
+        <Variable Name="CncState" />
+        <Variable Name="Mode" />
+        <Variable Name="ManualPositioning">
+          <Variable Name="diPos" />
+          <Variable Name="diVel" />
+        </Variable>
+        <Variable Name="ManualConfig">
+          <Variable Name="diPos" />
+          <Variable Name="diVel" />
+          <Variable Name="diAxis" />
+        </Variable>
+        <Variable Name="diIsAuto" />
+        <Variable Name="diStopAuto" />
+      </Task>
+    </Module>
+  </DefaultView>
+</OpcUaSource>

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pdef:Page xmlns:pdef="http://www.br-automation.com/iat2015/pageDefinition/v2" id="pageMain" layoutRefId="layout_1">
+  <Assignments>
+    <Assignment type="Content" baseContentRefId="ContentMain" areaRefId="area1" backColor="rgba(173, 255, 47, 1)" />
+    <Assignment type="Content" baseContentRefId="ContentNavigation" areaRefId="area2" backColor="rgba(64, 224, 208, 1)" />
+    <Assignment type="Content" baseContentRefId="ContentHeader" areaRefId="area3" backColor="rgba(154, 205, 50, 1)" />
+  </Assignments>
+</pdef:Page>

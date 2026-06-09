@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pdef:Page xmlns:pdef="http://www.br-automation.com/iat2015/pageDefinition/v2" id="ObserveCommon" layoutRefId="layout_1">
+  <Assignments>
+    <Assignment type="Content" baseContentRefId="ContentNavigation" areaRefId="area2" />
+    <Assignment type="Content" baseContentRefId="ContentHeader" areaRefId="area3" />
+    <Assignment type="Content" baseContentRefId="ObserveContent" areaRefId="area1" />
+  </Assignments>
+</pdef:Page>

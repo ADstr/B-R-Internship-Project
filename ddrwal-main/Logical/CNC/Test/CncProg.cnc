@@ -1,0 +1,11 @@
+
+%001 (CncProgram)
+
+N10 G90 G01 X0 Y0 Z0 F1000
+N20 G91
+N30 LR
+N60 LWW
+
+
+
+N999 M30

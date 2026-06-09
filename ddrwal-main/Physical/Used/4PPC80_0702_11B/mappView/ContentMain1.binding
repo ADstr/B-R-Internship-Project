@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="ContentMain_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diPowerON" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="PowerButton" attribute="selectedIndex" />
+</Binding>
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diLetter" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ChooseLetter" attribute="selectedIndex" />
+</Binding>
+		<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:ManualConfig.diVel" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="VelInput" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:ManualConfig.diAxis" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ChooseAxis" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="VelInput" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="JogButton" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="PlusJog" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ChooseAxis" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="Label4" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="SAxisButton" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="MinusJog" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="PosInput" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsManual" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="Label3" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diStop" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ButtonStop" attribute="value" />
+		</Binding>
+		<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpCncFlex_0.IsHomed" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ImageList1" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpCncFlex_0.Home" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ImageList1" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsAuto" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ButtonStop" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsAuto" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ChooseLetter" attribute="visible" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:CncState" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="DropDownBox1" attribute="selectedIndex" />
+</Binding>
+
+
+
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:Mode" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="DropDownBox2" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:ManualConfig.diPos" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="PosInput" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="listElement">
+				<Selector xsi:type="opcUa" refId="::Program:MpAxis_X.Info.PLCopenState" attribute="value" />
+				<be:List xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xsi:type="be:session" attribute="value">				
+					<bt:Element index="0" refId="PLC_INVALID_CONFIGURATION" />
+					<bt:Element index="1" refId="PLC_OPEN_CONTINUOUS_MOTION" />
+					<bt:Element index="2" refId="PLC_OPEN_DISABLED" />
+					<bt:Element index="3" refId="PLC_OPEN_DISCRETE_MOTION" />
+					<bt:Element index="4" refId="PLC_OPEN_ERRORSTOP" />
+					<bt:Element index="5" refId="PLC_OPEN_HOMING" />
+					<bt:Element index="6" refId="PLC_OPEN_STANDSTILL" />
+					<bt:Element index="7" refId="PLC_OPEN_STARTUP" />
+					<bt:Element index="8" refId="PLC_OPEN_STOPPING" />
+					<bt:Element index="9" refId="PLC_OPEN_SYNCHRONIZED_MOTION" />
+				</be:List>
+</Source>
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="TextOutput1" attribute="value" />
+</Binding>
+		<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diIsAuto" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="ButtonStopAuto" attribute="visible" />
+</Binding>
+
+
+
+		
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Z.Velocity" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA1" attribute="graph[graph3].cursorNode" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Y.Velocity" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA1" attribute="graph[graph2].cursorNode" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_X.Velocity" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA1" attribute="graph[graph1].cursorNode" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Z.Position" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA2" attribute="graph[graph3].cursorNode" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Y.Position" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA2" attribute="graph[graph2].cursorNode" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_X.Position" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA2" attribute="graph[graph1].cursorValue" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_X.Position" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="NumericOutput4" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Y.Position" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="NumericOutput7" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Z.Position" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="NumericOutput8" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Y.Velocity" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA1" attribute="graph[graph2].node" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_X.Velocity" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA1" attribute="graph[graph1].node" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Z.Velocity" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA1" attribute="graph[graph3].node" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_X.Position" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA2" attribute="graph[graph1].node" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Y.Position" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA2" attribute="graph[graph2].node" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:MpAxis_Z.Position" attribute="node" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="OnlineChartHDA2" attribute="graph[graph3].node" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:diSAxisOn" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="SAxisButton" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:JogNegativeOn" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="MinusJog" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program:JogPositiveOn" attribute="value" />
+<Target xsi:type="brease" contentRefId="ContentMain" widgetRefId="PlusJog" attribute="value" />
+</Binding>
+</Bindings>
+</BindingsSet>

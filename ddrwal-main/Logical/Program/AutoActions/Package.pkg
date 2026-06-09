@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">AutoConfig.st</Object>
+    <Object Type="File">MeasureObject.st</Object>
+    <Object Type="File">EngraveLetter.st</Object>
+    <Object Type="File">ObjectDisappeared.st</Object>
+    <Object Type="File">Stop.st</Object>
+  </Objects>
+</Package>

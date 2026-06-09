@@ -1,0 +1,11 @@
+
+%001 (CncProgram)
+N5 LStart
+N10 G91 G01 Y100
+N25 G91 G01 Z-11
+N20 La2
+N30 Lw
+N40 La1
+N50 LHome
+
+N999 M30
